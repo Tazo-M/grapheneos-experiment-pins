@@ -1,0 +1,17 @@
+GrapheneOS release: 2026121000
+
+Pixel 9
+Device: tokay
+Kernel target: caimito
+Builder repository: https://gitlab.com/grapheneos/kernel_pixel_6.1
+Builder commit: 14709e8aacc5130f623562f84cd4c5dfb7f5e49d
+Common repository: https://github.com/GrapheneOS/kernel_common-6.1
+Common commit: 514632557abd0ff90f2d92f0fd90ce9f1eb9aa2b
+
+Pixel 10
+Device: frankel
+Kernel target: muzel
+Builder repository: https://github.com/GrapheneOS/kernel_pixel
+Builder commit: 18006cb936765d0d4416987303361f5e09ca18e6
+Common repository: https://github.com/GrapheneOS/kernel_common-6.18
+Common commit: be612a641401652253d2c5eb9298b494201c18a0
